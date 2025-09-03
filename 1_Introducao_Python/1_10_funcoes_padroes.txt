@@ -1,0 +1,22 @@
+Funções Padrões
+
+Internas
+    - Sem o uso de import
+    - abs() # retorna valor absoluto
+    - max() # retorna o maior valor
+    - min() # retorna o menor valor
+    - round() # arredonda o valor
+    - sum() # soma valores
+
+Módulos nativos
+    - from statistcs import *
+    - mean() # calcular a média
+    - median() # calcular a mediana
+    - mode() # calcular o modo
+    - stdev() # calcular o desvio padrão
+    - variance() # calcular a variância
+
+Instalação
+    - python -m pip install numpy
+    - from numpy import *
+    - a = random.random((8, 8))

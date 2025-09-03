@@ -1,0 +1,67 @@
+Estruturas de decisão
+    - O programa deve decidir entre diferentes fluxos, de acordo com entradas
+    - Por exemplo, se a nota de um aluno é maior ou igual a 7, ele é aprovado, caso contrário é reprovado
+
+Como funciona
+    Se nota >= 7 então
+        Aprovado
+
+Identação
+if (condicao logica):
+    // bloco de codigo
+    // bloco de codigo
+    // bloco de codigo
+    // bloco de codigo
+elif (condicao logica):
+    // bloco de codigo
+    // bloco de codigo
+    // bloco de codigo
+else:
+    // bloco de codigo
+    // bloco de codigo
+
+Operadores de comparação
+    < - menor que
+    > - maior que
+    <= - menor igual
+    >= - maior igual
+    != - diferente
+    == - igual
+
+Operadores lógicos
+    and - E
+    or - ou
+    not = não
+
+Exemplo
+nota = 7
+
+if nota >= 7:
+    print('Aprovado')
+else:
+    print('Reprovado')
+
+Teste
+nota = 7
+frequencia = 90
+
+if nota >= 7 and frequencia > 70:
+    print('Aprovado')
+else: print('Reprovado')
+
+if nota >= 7 or frequencia > 70:
+    print('Aprovado')
+else:
+    print('Reprovado')
+
+Elif
+    nota = 7
+
+    if nota <= 4:
+        print('Reprovado')
+    elif nota > 4 and nota <= 6:
+        print('Exame')
+    else:
+        print('Aprovado')
+
+    

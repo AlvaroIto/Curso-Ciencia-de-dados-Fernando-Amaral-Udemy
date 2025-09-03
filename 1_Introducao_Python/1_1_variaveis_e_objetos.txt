@@ -1,0 +1,64 @@
+Variável
+    - 'Espaço' em memória, para guardar um valor durante a execução de um programa
+    - Por exemplo, você tem um programa para prever as vendas. Você vai precisar de uma variável para, por exemplo, saber quantoos meses para frente o programa deve prever.
+
+Variável tem um tipo
+    - Texto (String). Ex: Nome
+    - Inteiro. Ex: Idade
+    - Float. Ex: Altura
+    - Lógico. Ex: Falso (transação fraudulenta)
+
+Declaração de variáveis no Python é implícita: fracamente tipada
+
+Exemplos:
+    - Criar variável do tipo Inteiro
+    x = 1
+    - Criar variável do tipo Float
+    x = 3.13
+    - Criar variável do tipo String
+    z = "Python"
+    z = 'Python'
+    - Criar variável do tipo lógica
+    w = True
+    y = False
+
+Principais Operadores
+    É possível realizar operação entre variáveis +, -, /, *
+
+Exibir valores no console
+    print('Este texto será impresso no console')
+    print(x)
+    print('Texto e duas variáveis', x, z)
+
+Verificar tipo
+    type(x)
+
+    x = 10
+    type(x)
+    <class 'int'>
+
+    y = 'Python'
+    type(y)
+    <class 'str'>
+
+Entrada de valores
+    x = input('Informe um valor')
+        - Aguarda o usuário entrar o dado
+        - Criar a variável x como string e armazena o valor
+        - Independente do tipo de dado informado, a variável será sempre string
+
+Conversão de valores
+    x = int(z)
+    w = str(m)
+    t = floar(l)
+
+Comentárioo
+    - Texto ignorado (Não interpretado)
+    - Usado para lembretes e documentação do código
+    - Comentário até o final da linha
+        # Este texto é um comentário
+        x = 10 # a partir daqui é um comentário
+    - Comentário dde várias linhas
+        ''' Aqui começa um comentário
+        Aqui ele continua
+        e aqui ele termina '''

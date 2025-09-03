@@ -1,0 +1,15 @@
+NumPy
+    Computação Cientifica: facilitam operações matemáticas avançadas e outros tipos de operações em muitos dados
+    Objeto de Matriz Multidimensional
+    Variedade de rotinas para operações rápidas em matrizes
+    Os arrys NumPy têm um tamanho fixo na criação, aoo contrárioo das listas Python (que podem crescer dinamicamente)
+    Os elementos em uma matriz NumPy devem ser todos do mesmo tipo dados e, portanto, terão o mesmo tamanho na memória
+
+Criar Matriz
+    import numpy as np
+    
+    # criar uma matriz unidimensinoal
+    a = np.array([12, 34, 26, 18, 10])
+    print(a)
+    print(a.dtype)
+

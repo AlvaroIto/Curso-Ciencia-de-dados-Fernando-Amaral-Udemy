@@ -1,0 +1,30 @@
+Funções
+    Blocos de código reutilizáveis
+    Podem ser chamadas de qualquer parte do programa
+    Podem ser chamados de outros programas
+
+Exemplo:
+    #função
+    def imprime():
+        print('Esta é uma função')
+    # executando a função
+        imprime()
+
+Exemplo com parametro:
+    def imprime(n):
+    print(n)
+    #executando a função
+    imprime('Impressão desse texto')
+
+Exemplo com retorno
+    def potencia(n):
+        return n * n
+    #executando a função
+    x = potencia(3)
+
+Exemplo com valor default
+    def intervalo(inic=1, fim=10):
+        for inic in range(1, fim+1):
+            print(inic)
+    intervalo(1,10)
+    intervalo()

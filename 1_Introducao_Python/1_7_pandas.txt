@@ -1,0 +1,8 @@
+Pandas
+    É uma biblioteca do Python que permite que tratamento de dados tabulares e os dados podem ser de tipos diferentes em diferentes colunas
+    Tem 2 objetos principais Data frame (tabela de um banco de dados), Series (são dados em série, coluna de um data frame)
+
+Exemplo:
+    import panda as pd
+    dados = pd.read_csv('basecensus.csv')
+    

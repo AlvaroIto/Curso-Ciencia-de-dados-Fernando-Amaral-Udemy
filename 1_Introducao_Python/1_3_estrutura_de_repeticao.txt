@@ -1,0 +1,34 @@
+Estrutura de repetição
+    - Muitas vezes estruturas de código tem que ser repetidas
+    - Em muitos casos, estas repetições são defenidas dinamicamente (input do usuário)
+
+Exemplo
+    - Entre o salários dos 5 funcionários:
+        func1 = float(input())
+        func2 = float(input())
+        func3 = float(input())
+        func4 = float(input())
+        func5 = float(input())
+    - Entre a quantidade de funcionários, e em seguida o salário de cada um:
+
+
+Dois tipos principais
+    - Executa enquanto condição lógica for verdadeira
+    - Executa um númeo de n vezes
+
+    While
+        count = 1
+        while count <= 5:
+            print(count)
+            count += 1
+
+    For
+        for n in range(0, 10):
+            print(n)
+
+
+Interrupções
+    #cancela o laço
+    break
+    #reinicia o laço
+    continue

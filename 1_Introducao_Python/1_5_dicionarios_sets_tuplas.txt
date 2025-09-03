@@ -1,0 +1,15 @@
+Dicionários
+    - conjunto de chave/valor associados
+    - declarados por chaves e separados por dois pontos
+    - Exemplo: 
+        Precos = {'lapis': 5.5, 'borracha': 7.0, 'caneta': 6.5}
+    
+Sets
+    - conjuntos não ordenados e não repetidos de elementos
+    - Exemplo:
+        animais = {'gato', 'cachorro'}
+
+Tuplas
+    - São listas que não podem ser alteradas.
+    - Exemplo:
+        tp1 = (1, 2, 3, 4, 5, 6)

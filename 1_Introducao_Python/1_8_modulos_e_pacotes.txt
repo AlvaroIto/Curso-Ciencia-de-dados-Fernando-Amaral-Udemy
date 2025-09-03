@@ -1,0 +1,32 @@
+Módulos
+    - Conjuntos de funcionalidades organizadas em arquivos
+
+Exemplo
+    import statistics
+    x = statistics.mean(z)
+    y = statistics.median(z)
+
+Usando sem nome do Módulo
+    from statistics import mean, median
+        mean()
+        median()
+    
+Packages
+    - Permite organizar módulos usando uma notação de pontos
+    - import cienciadadoso.estatistica, cienciadedados.machinelearning
+
+Bibliotecas Padrão
+    - Milhares de funções usadas no dia a dia:
+        Funções Matemáticas
+        Numeros aleatórios
+        Criptografica
+        Leitura ded arquivos
+        Protocolos de Comunicação
+
+Módulos e pacotes adicionais
+    - Python Packaging Index: https://pypi.org
+    - pip é um programa para instalar módulos e pacotes
+        - instalando o pip: (promp de comando)
+            python -m ensurepip -- default-pip
+    - instalando um pacote:
+        pip install numpy

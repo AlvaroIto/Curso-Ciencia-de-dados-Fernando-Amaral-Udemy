@@ -1,0 +1,16 @@
+Listas
+    Vetor de Valores
+    Dados não precisam ser do mesmo tipo
+
+Criando Listas
+    lst = [1, 2, 3, 4, 5]
+    lst2 = [1, 2, 3, '4', True]
+    lst3 = [12,[1, 2, 3, 4, 5], 'a']
+    lst4 = list(range(0, 10))
+
+Acesso ao primeiro elemento - indexadas em zero
+    lst[0]
+
+Numero de elementos em uma Listas
+    len(lst)
+
